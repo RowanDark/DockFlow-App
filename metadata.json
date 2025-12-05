@@ -1,0 +1,5 @@
+{
+  "name": "DockFlow Scheduler",
+  "description": "A Microsoft Teams-ready logistics application for scheduling warehouse dock deliveries with AI-assisted conflict resolution and smart booking.",
+  "requestFramePermissions": []
+}
